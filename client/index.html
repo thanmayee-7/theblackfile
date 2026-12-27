@@ -1,0 +1,631 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#171512" />
+
+  <meta
+    name="description"
+    content="The Black File Bureau. An immersive detective investigation experience. Every secret leaves a trace."
+  />
+
+  <title>THE BLACK FILE — Every Secret Leaves a Trace</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="/styles/main.css" />
+</head>
+
+<body>
+
+  <div class="film-grain" aria-hidden="true"></div>
+  <div class="vignette" aria-hidden="true"></div>
+
+  <!-- INTRODUCTION -->
+
+  <main id="app">
+
+    <section id="entrance" class="screen entrance active">
+
+      <div class="entrance-top">
+        <div class="bureau-mark">
+          <span class="mark-symbol">B</span>
+          <span>BLACK FILE BUREAU</span>
+        </div>
+
+        <div class="top-classification">
+          PRIVATE INVESTIGATIONS DIVISION
+          <span>EST. 1947</span>
+        </div>
+      </div>
+
+      <div class="entrance-content">
+
+        <p class="eyebrow reveal">
+          AN ARCHIVE OF UNRESOLVED TRUTHS
+        </p>
+
+        <div class="title-frame reveal">
+          <span class="title-rule"></span>
+          <h1>THE BLACK <em>FILE</em></h1>
+          <span class="title-rule"></span>
+        </div>
+
+        <p class="entrance-tagline reveal">
+          Every secret leaves a trace.
+        </p>
+
+        <div class="entrance-description reveal">
+          <p>
+            Some stories are buried.<br>
+            Some truths are deliberately forgotten.
+          </p>
+          <p class="description-small">
+            THE ARCHIVE IS WAITING FOR ITS NEXT INVESTIGATOR.
+          </p>
+        </div>
+
+        <button id="begin-btn" class="primary-button reveal">
+          <span>ENTER THE BUREAU</span>
+          <span class="button-arrow">↗</span>
+        </button>
+
+      </div>
+
+      <div class="entrance-bottom">
+        <span>ALL RECORDS CLASSIFIED</span>
+        <span>ARCHIVE ACCESS: RESTRICTED</span>
+        <span>1949 / VOL. I</span>
+      </div>
+
+    </section>
+
+
+    <!-- THE LETTER -->
+
+    <section id="letter-screen" class="screen letter-screen">
+
+      <div class="letter-heading">
+        <span>INCOMING CORRESPONDENCE</span>
+        <span>DOCUMENT NO. 0001</span>
+      </div>
+
+      <article class="letter-paper">
+
+        <div class="letter-stamp">
+          <span>BLACK FILE</span>
+          <strong>CONFIDENTIAL</strong>
+        </div>
+
+        <div class="letter-meta">
+          <span>PRIVATE CORRESPONDENCE</span>
+          <span>OCTOBER 17, 1949</span>
+        </div>
+
+        <div class="letter-body">
+
+          <p class="letter-salutation">To the recipient,</p>
+
+          <p>
+            You do not know who we are.
+            That is intentional.
+          </p>
+
+          <p>
+            Somewhere within this city, a truth has
+            disappeared. The official reports have been
+            closed. The witnesses have been dismissed.
+            The evidence has been filed away.
+          </p>
+
+          <p>
+            We are not convinced the matter is settled.
+          </p>
+
+          <p>
+            Your name has been entered into our records.
+            Your identity, for now, will remain undisclosed.
+          </p>
+
+          <p>
+            There is a case waiting in the archive.
+            Whether you choose to open it is entirely
+            your decision.
+          </p>
+
+          <p class="letter-signature">
+            The Bureau<br>
+            <em>Black File Division</em>
+          </p>
+
+        </div>
+
+        <div class="letter-footer">
+          <span>DESTROY AFTER READING</span>
+          <span>DO NOT DISCUSS THIS LETTER</span>
+        </div>
+
+      </article>
+
+      <button id="accept-letter-btn" class="primary-button">
+        <span>ACCEPT THE ASSIGNMENT</span>
+        <span class="button-arrow">↗</span>
+      </button>
+
+      <button id="decline-letter-btn" class="text-button">
+        RETURN TO ENTRANCE
+      </button>
+
+    </section>
+
+
+    <!-- INVESTIGATOR'S OFFICE -->
+
+    <section id="bureau-screen" class="screen bureau-screen">
+
+      <header class="bureau-header">
+
+        <div class="bureau-brand">
+          <span class="brand-monogram">B</span>
+          <div>
+            <strong>THE BLACK FILE</strong>
+            <span>PRIVATE INVESTIGATIONS DIVISION</span>
+          </div>
+        </div>
+
+        <div class="header-center">
+          <span>ARCHIVE SYSTEM</span>
+          <span class="system-status">
+            <i></i> CONNECTION SECURE
+          </span>
+        </div>
+
+        <button id="personnel-btn" class="personnel-button">
+          <span>INVESTIGATOR</span>
+          <strong>IDENTITY SEALED</strong>
+        </button>
+
+      </header>
+
+
+      <div class="bureau-layout">
+
+        <aside class="sidebar">
+
+          <div class="sidebar-label">BUREAU DIRECTORY</div>
+
+          <nav class="bureau-nav" aria-label="Bureau navigation">
+
+            <button class="nav-item active" data-view="office">
+              <span class="nav-icon">⌂</span>
+              <span>THE OFFICE</span>
+              <span class="nav-index">01</span>
+            </button>
+
+            <button class="nav-item" data-view="archive">
+              <span class="nav-icon">▤</span>
+              <span>CASE ARCHIVE</span>
+              <span class="nav-index">02</span>
+            </button>
+
+            <button class="nav-item" data-view="evidence">
+              <span class="nav-icon">⌕</span>
+              <span>EVIDENCE CABINET</span>
+              <span class="nav-index">03</span>
+            </button>
+
+            <button class="nav-item" data-view="journal">
+              <span class="nav-icon">✎</span>
+              <span>PERSONAL JOURNAL</span>
+              <span class="nav-index">04</span>
+            </button>
+
+            <button class="nav-item" data-view="reports">
+              <span class="nav-icon">▧</span>
+              <span>CASE REPORTS</span>
+              <span class="nav-index">05</span>
+            </button>
+
+          </nav>
+
+          <div class="sidebar-bottom">
+
+            <div class="sidebar-file">
+              <span>YOUR FIRST ASSIGNMENT</span>
+              <strong>CASE 001</strong>
+              <p>THE VANISHING HOUR</p>
+            </div>
+
+            <div class="sidebar-footer">
+              <span>BLACK FILE BUREAU</span>
+              <span>1949</span>
+            </div>
+
+          </div>
+
+        </aside>
+
+
+        <section class="workspace">
+
+          <div class="workspace-topbar">
+            <div class="breadcrumbs">
+              <span>THE BUREAU</span>
+              <span>/</span>
+              <strong id="breadcrumb-current">THE OFFICE</strong>
+            </div>
+
+            <div class="date-display">
+              <span>OCTOBER 17, 1949</span>
+              <span>MONDAY</span>
+            </div>
+          </div>
+
+
+          <!-- OFFICE VIEW -->
+
+          <section id="office-view" class="view active">
+
+            <div class="welcome-row">
+
+              <div>
+                <p class="eyebrow">PRIVATE INVESTIGATIONS DIVISION</p>
+                <h2>Welcome to the <em>unknown.</em></h2>
+                <p class="welcome-description">
+                  Your appointment has been confirmed.
+                  Your first assignment is ready.
+                </p>
+              </div>
+
+              <div class="office-seal">
+                <span>B</span>
+                <small>RESTRICTED<br>ACCESS</small>
+              </div>
+
+            </div>
+
+
+            <div class="office-divider"></div>
+
+
+            <div class="section-heading">
+              <div>
+                <span class="eyebrow">01 / CURRENT ASSIGNMENT</span>
+                <h3>The case awaiting you.</h3>
+              </div>
+              <span class="classification">CONFIDENTIAL</span>
+            </div>
+
+
+            <article class="featured-case">
+
+              <div class="case-visual">
+                <div class="case-image-placeholder">
+                  <span class="image-number">BF / 001</span>
+                  <span class="image-clock">XI</span>
+                  <span class="image-caption">BLACKWOOD HOTEL</span>
+                </div>
+                <div class="case-image-overlay"></div>
+              </div>
+
+              <div class="case-information">
+
+                <div class="case-meta">
+                  <span>CASE NO. 001</span>
+                  <span>OCTOBER 1949</span>
+                </div>
+
+                <h3>THE VANISHING <em>HOUR</em></h3>
+
+                <p>
+                  A hotel guest disappears without a trace.
+                  The records suggest one thing.
+                  The witnesses suggest another.
+                  And a photograph refuses to make sense.
+                </p>
+
+                <div class="case-details">
+                  <div>
+                    <span>LOCATION</span>
+                    <strong>BLACKWOOD HOTEL</strong>
+                  </div>
+                  <div>
+                    <span>CLASSIFICATION</span>
+                    <strong>RESTRICTED</strong>
+                  </div>
+                  <div>
+                    <span>STATUS</span>
+                    <strong>UNRESOLVED</strong>
+                  </div>
+                </div>
+
+                <button id="open-case-btn" class="primary-button case-button">
+                  <span>OPEN CASE DOSSIER</span>
+                  <span class="button-arrow">↗</span>
+                </button>
+
+              </div>
+
+            </article>
+
+
+            <div class="lower-grid">
+
+              <article class="desk-panel">
+                <div class="panel-heading">
+                  <span>THE PERSONNEL FILE</span>
+                  <span>● SEALED</span>
+                </div>
+
+                <div class="personnel-content">
+                  <div class="identity-placeholder">?</div>
+                  <div>
+                    <h4>UNKNOWN INVESTIGATOR</h4>
+                    <p>Identity withheld by bureau order.</p>
+                    <button id="open-profile-btn" class="subtle-button">
+                      EXAMINE RECORD →
+                    </button>
+                  </div>
+                </div>
+              </article>
+
+
+              <article class="desk-panel">
+                <div class="panel-heading">
+                  <span>ARCHIVE STATUS</span>
+                  <span>VOL. I</span>
+                </div>
+
+                <div class="archive-status">
+                  <div>
+                    <strong>01</strong>
+                    <span>AVAILABLE CASE</span>
+                  </div>
+                  <div>
+                    <strong>00</strong>
+                    <span>RESOLVED CASES</span>
+                  </div>
+                  <div>
+                    <strong>04</strong>
+                    <span>ARCHIVE SECTIONS</span>
+                  </div>
+                </div>
+              </article>
+
+            </div>
+
+
+            <footer class="workspace-footer">
+              <span>THE BLACK FILE BUREAU · INTERNAL USE ONLY</span>
+              <span>EVERY SECRET LEAVES A TRACE.</span>
+            </footer>
+
+          </section>
+
+
+          <!-- ARCHIVE VIEW -->
+
+          <section id="archive-view" class="view">
+
+            <div class="view-heading">
+              <p class="eyebrow">02 / CLASSIFIED RECORDS</p>
+              <h2>The Case <em>Archive.</em></h2>
+              <p>Every unresolved incident has a story.</p>
+            </div>
+
+            <div class="archive-controls">
+              <span>VOLUME I — 1949</span>
+              <span>1 RECORD FOUND</span>
+            </div>
+
+            <article class="archive-card">
+              <div class="archive-card-top">
+                <span>BF / 001</span>
+                <span class="classification">RESTRICTED</span>
+              </div>
+
+              <div class="archive-card-content">
+                <div class="archive-number">001</div>
+                <div>
+                  <h3>THE VANISHING <em>HOUR</em></h3>
+                  <p>Blackwood Hotel · October 1949</p>
+                  <span class="archive-status-label">● OPEN FOR INVESTIGATION</span>
+                </div>
+              </div>
+
+              <button id="archive-open-case" class="primary-button">
+                <span>EXAMINE DOSSIER</span>
+                <span class="button-arrow">↗</span>
+              </button>
+            </article>
+
+            <p class="archive-note">
+              ADDITIONAL RECORDS HAVE BEEN WITHHELD.
+            </p>
+
+          </section>
+
+
+          <!-- DOSSIER VIEW -->
+
+          <section id="dossier-view" class="view">
+
+            <div class="view-heading">
+              <p class="eyebrow">CASE 001 / INITIAL BRIEFING</p>
+              <h2>The Vanishing <em>Hour.</em></h2>
+              <p>Blackwood Hotel · October 1949</p>
+            </div>
+
+            <article class="dossier-paper">
+
+              <div class="dossier-paper-header">
+                <span>BLACK FILE BUREAU</span>
+                <span>DOCUMENT BF-001-A</span>
+              </div>
+
+              <div class="dossier-paper-body">
+
+                <p class="eyebrow">CASE BRIEF / RESTRICTED</p>
+
+                <h3>THE VANISHING HOUR</h3>
+
+                <p>
+                  On a rainy evening in October 1949, a private
+                  guest disappeared from the Blackwood Hotel.
+                </p>
+
+                <p>
+                  The hotel register records their departure.
+                  The night manager insists they never checked out.
+                </p>
+
+                <p>
+                  The corridor clock stopped. Three witnesses
+                  have provided conflicting accounts.
+                </p>
+
+                <p>
+                  A photograph appears to have been taken at a
+                  time when nobody claims to have been there.
+                </p>
+
+                <p class="dossier-instruction">
+                  Your assignment is to reconstruct the events
+                  and establish what actually happened.
+                </p>
+
+                <div class="dossier-signature">
+                  <span>AUTHORISED BY</span>
+                  <strong>THE BUREAU</strong>
+                </div>
+
+              </div>
+
+              <div class="dossier-paper-footer">
+                DOCUMENT END · HANDLE WITH CARE
+              </div>
+
+            </article>
+
+            <div class="dossier-actions">
+              <button id="return-office-btn" class="secondary-button">
+                ← RETURN TO OFFICE
+              </button>
+
+              <button id="assignment-btn" class="primary-button">
+                <span>RECEIVE ASSIGNMENT</span>
+                <span class="button-arrow">↗</span>
+              </button>
+            </div>
+
+          </section>
+
+
+          <!-- OTHER SECTIONS: PHASE 1 PLACEHOLDERS -->
+
+          <section id="evidence-view" class="view">
+            <div class="view-heading">
+              <p class="eyebrow">03 / INVESTIGATION RECORDS</p>
+              <h2>The Evidence <em>Cabinet.</em></h2>
+              <p>Collected evidence will be catalogued here.</p>
+            </div>
+            <div class="empty-state">
+              <span>▤</span>
+              <h3>NO EVIDENCE CATALOGUED</h3>
+              <p>Begin an investigation to populate this cabinet.</p>
+            </div>
+          </section>
+
+          <section id="journal-view" class="view">
+            <div class="view-heading">
+              <p class="eyebrow">04 / PRIVATE RECORDS</p>
+              <h2>Personal <em>Journal.</em></h2>
+              <p>A place for observations and private theories.</p>
+            </div>
+            <div class="journal-paper">
+              <label for="journal-notes">INVESTIGATOR'S NOTES</label>
+              <textarea
+                id="journal-notes"
+                placeholder="Record your observations here..."
+                rows="8"
+              ></textarea>
+              <button id="save-notes-btn" class="primary-button">
+                <span>SAVE NOTES</span>
+                <span class="button-arrow">↗</span>
+              </button>
+              <span id="journal-status" class="journal-status"></span>
+            </div>
+          </section>
+
+          <section id="reports-view" class="view">
+            <div class="view-heading">
+              <p class="eyebrow">05 / CLOSED INVESTIGATIONS</p>
+              <h2>Case <em>Reports.</em></h2>
+              <p>Final findings and completed investigations.</p>
+            </div>
+            <div class="empty-state">
+              <span>▧</span>
+              <h3>NO COMPLETED REPORTS</h3>
+              <p>Your first report has not yet been filed.</p>
+            </div>
+          </section>
+
+        </section>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- PERSONNEL MODAL -->
+
+  <div id="personnel-modal" class="modal" aria-hidden="true">
+
+    <div class="modal-backdrop" data-close-modal></div>
+
+    <section class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+
+      <button class="modal-close" data-close-modal aria-label="Close">×</button>
+
+      <p class="eyebrow">PERSONNEL RECORD / RESTRICTED</p>
+
+      <div class="personnel-seal-large">?</div>
+
+      <h2 id="modal-title">IDENTITY <em>SEALED.</em></h2>
+
+      <div class="personnel-data">
+        <div><span>NAME</span><strong>WITHHELD</strong></div>
+        <div><span>INVESTIGATOR ID</span><strong>UNASSIGNED</strong></div>
+        <div><span>APPOINTMENT</span><strong>CONFIRMED</strong></div>
+        <div><span>ACCESS LEVEL</span><strong>RESTRICTED</strong></div>
+      </div>
+
+      <p class="modal-note">
+        Certain records have been withheld by bureau order.
+        Further information may become available as the
+        investigation progresses.
+      </p>
+
+    </section>
+
+  </div>
+
+
+  <!-- NOTIFICATION -->
+
+  <div id="notification" class="notification" role="status" aria-live="polite"></div>
+
+  <script type="module" src="/scripts/main.js"></script>
+
+</body>
+</html>
